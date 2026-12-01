@@ -1,5 +1,7 @@
 # Resonant Strike
 
+**Live site:** [https://gerardrecinto.github.io/resonant-strike/](https://gerardrecinto.github.io/resonant-strike/)
+
 [![Go Reference](https://pkg.go.dev/badge/github.com/gerardrecinto/resonant-strike.svg)](https://pkg.go.dev/github.com/gerardrecinto/resonant-strike)
 [![License](https://img.shields.io/github/license/gerardrecinto/resonant-strike)](LICENSE)
 [![Go version](https://img.shields.io/github/go-mod/go-version/gerardrecinto/resonant-strike)](go.mod)
